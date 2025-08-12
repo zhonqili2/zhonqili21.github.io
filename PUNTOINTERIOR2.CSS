@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+body {
+font-family: 'Poppins', sans-serif;
+}
+
+.title-font {
+font-family: 'Playfair Display', serif;
+}
+
+.product-card:hover .product-overlay {
+opacity: 1;
+transform: translateY(0);
+}
+
+.product-overlay {
+transition: all 0.3s ease;
+opacity: 0;
+transform: translateY(20px);
+}
+
+.testimonial-card {
+transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link::after {
+content: '';
+display: block;
+width: 0;
+height: 2px;
+background: #B39A82;
+transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+width: 100%;
+}
+
+.hero-image {
+background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+url('https://blog.rosen.cl/hs-fs/hubfs/Tipos%20de%20living12.jpg?width=800&height=758&name=Tipos%20de%20living12.jpg');
+background-size: cover;
+background-position: center;
+}
+
+.btn-marron {
+background-color: #3C3226;
+color: white;
+}
+
+.btn-marron:hover {
+background-color: #2f281f;
+}
+
+.text-marron {
+color: #3C3226;
+}
+
+.text-marron:hover {
+color: #2f281f;
+}
